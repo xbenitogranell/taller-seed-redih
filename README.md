@@ -23,7 +23,5 @@ Existen dos opciones:
 2) Si dispones de una [cuenta de Github](https://github.com/) y sabes utilizar Git:
 Puedes [clonar](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) el repositorio directamente en tu ordenador. Esto te permitirá mantener una copia sincronizada y gestionar los cambios de forma más eficiente.
 
-#Licencia
-Los scripts de análisis de datos contenidos en este repositorio son de acceso público bajo una licencia Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0).
-
-No obstante, debe tenerse en cuenta que la base de datos asociada no es de dominio público y que el acceso a los datos brutos está restringido. Las solicitudes razonables de acceso serán evaluadas y consideradas.
+# Licencia
+Los scripts contenidos en este repositorio son de acceso público bajo una licencia Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0). No obstante, debe tenerse en cuenta que la base de datos asociada no es de dominio público y que el acceso a los datos brutos está restringido. Las solicitudes razonables de acceso serán evaluadas y consideradas.
