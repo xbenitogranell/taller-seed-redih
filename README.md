@@ -1,8 +1,8 @@
 # taller_seed_redih
-Repositorio del taller online de ReDiH sobre la base de datos de diatomeas de Iberoamérica (01/12/2026).
+Repositorio del taller online "base de datos ecológica de diatomeas de Iberoamérica", organizado por la Red de Diatomologos de Habla Hispana [ReDiH](https://sites.google.com/view/diatomologoshispanohablantes/inicio) - online 01/12/2026
 
 # SeeD
-La base de datos de diatomeas [**SeeD**](https://xbenitogranell.github.io/projects/2_project/) es el resultado de un proyecto de colaboración financiado por la [International Society for Diatom Research (ISDR)](https://isdr.org/about-isdr-grants/). 
+La base de datos de diatomeas [**SeeD**](https://xbenitogranell.github.io/projects/2_project/) es el resultado de un proyecto de colaboración para jóvenes investigadores financiado por la [International Society for Diatom Research (ISDR)](https://isdr.org/about-isdr-grants/). 
 
 # Objetivos del taller: 
 - Impulsar la colaboración científica sobre ecología de diatomeas mediante el análisis del mayor número posible de conjuntos de datos procedentes de distintos ecosistemas y regiones de Iberoamérica.
