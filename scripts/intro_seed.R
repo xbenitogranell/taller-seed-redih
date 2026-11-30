@@ -16,7 +16,7 @@ scriptpath <- dirname(rstudioapi::getSourceEditorContext()$path) # path of curre
 path_repo_root <- dirname(scriptpath) # path to the cloned repo
 
 # Declare a resultpath where to store any output created
-resultpath <- file.path(path_repo_root, "outputs")
+resultpath <- file.path(path_repo_root, "results")
 
 # Create the folder "outputs" if it's not found/created
 if (!dir.exists(resultpath)){
@@ -42,10 +42,10 @@ db
 # For instance:
 south_america <- get_data_by_coordinates(
   db, #db element
-  longitude_min = -85, #specific arguments of the function
-  longitude_max = -30, #specific arguments of the function
-  latitude_min = -25, #specific arguments of the function
-  latitude_max = 15 #specific arguments of the function
+  longitude_min = -85,
+  longitude_max = -30, 
+  latitude_min = -25, 
+  latitude_max = 15 
 )
 
 # Let´s inspect the resulting output
@@ -285,8 +285,8 @@ gam_ph <- gam(cbind(Eunotia, total_count - Eunotia) ~ s(pH, k = 7),
 appraise(gam_ph)
 
 # However, these are on the link scale, here the logit scale. To visualise the fitted repsonse curve we need to transform back to the response scale, which we do using `conditional_values()`
-plot_predictions(
-  m_ph, 
+marginaleffects::plot_predictions(
+  gam_ph, 
   condition = "pH", 
   type = "response") +
   theme_article() +
